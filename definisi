@@ -104,7 +104,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <li><a href="#pustaka">Daftar pustaka</a></li>
   </ol>
 </nav>
-
+ 
 <main>
 <header class="hero">
   <h1>Mengenal Teknologi Informasi: Hotspot, File, Framework, Keamanan Jaringan, Firewall, Virus, dan Extranet</h1>
@@ -138,14 +138,14 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <path d="M262 92v40M242 112h40" stroke="#EAE8FF" stroke-width="2" stroke-linecap="round"/>
   </svg>
 </header>
-
+ 
 <section class="topic" id="pendahuluan">
   <h2>Pendahuluan</h2>
   <p>Perkembangan teknologi informasi memberikan kemudahan bagi manusia dalam memperoleh, mengolah, menyimpan, dan menyampaikan informasi. Berbagai teknologi seperti hotspot, file, framework, dan jaringan komputer telah banyak digunakan dalam kegiatan sehari-hari, baik di lingkungan pendidikan, pekerjaan, maupun masyarakat.</p>
   <p>Selain memberikan kemudahan, penggunaan teknologi informasi juga perlu memperhatikan aspek keamanan. Ancaman seperti akses tidak sah, firewall yang tidak memadai, dan virus komputer dapat mengganggu penggunaan perangkat maupun jaringan. Oleh karena itu, pemahaman mengenai teknologi informasi dan keamanan jaringan menjadi hal penting untuk dipelajari.</p>
   <p>Melalui pembahasan ini, pembaca diharapkan dapat memahami beberapa konsep dasar teknologi informasi, khususnya hotspot, file, framework, keamanan jaringan internet, intranet, extranet, firewall, virus komputer, serta kelebihan dan kerugian extranet.</p>
 </section>
-
+ 
 <section class="topic" id="hotspot">
   <h2>A. Pengertian/Definisi Hotspot</h2>
   <div class="def"><p>Hotspot adalah suatu area atau lokasi yang menyediakan akses internet melalui jaringan nirkabel (Wi-Fi).</p></div>
@@ -158,7 +158,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <figcaption>Gambar 1. Router atau access point memancarkan sinyal Wi-Fi ke ponsel, laptop, dan perangkat jaringan lain.</figcaption>
   </figure>
 </section>
-
+ 
 <section class="topic" id="file">
   <h2>B. Pengertian/Definisi File dalam Bidang TIK</h2>
   <div class="def"><p>File adalah kumpulan data atau informasi yang disimpan dalam bentuk digital dan diberi nama agar mudah dikenali serta digunakan kembali.</p></div>
@@ -171,7 +171,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <figcaption>Gambar 2. Contoh format file: dokumen (doc, pdf), gambar (psd, jpg, png, gif), video (mp4), dan audio (mp3).</figcaption>
   </figure>
 </section>
-
+ 
 <section class="topic" id="framework">
   <h2>C. Pengertian/Definisi Framework dalam Bidang TIK</h2>
   <div class="def"><p>Framework adalah kerangka kerja atau kumpulan struktur, aturan, dan komponen yang digunakan untuk membantu proses pengembangan perangkat lunak atau aplikasi.</p></div>
@@ -189,7 +189,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <figcaption>Gambar 3. Framework menyediakan kerangka kode; pola MVC memisahkan Model, View, dan Controller.</figcaption>
   </figure>
 </section>
-
+ 
 <section class="topic" id="keamanan">
   <h2>D. Keamanan Jaringan Internet/Intranet/Extranet</h2>
   <div class="def"><p>Keamanan jaringan merupakan upaya untuk melindungi jaringan komputer dan data yang ada di dalamnya dari akses yang tidak sah, pencurian informasi, kerusakan, serta berbagai ancaman keamanan lainnya.</p></div>
@@ -209,7 +209,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <figcaption>Gambar 4. Perisai dan gembok melambangkan perlindungan data: kerahasiaan, keutuhan, dan ketersediaan.</figcaption>
   </figure>
 </section>
-
+ 
 <section class="topic" id="firewall">
   <h2>E. Pengertian/Definisi Firewall</h2>
   <div class="def"><p>Firewall adalah sistem keamanan jaringan yang berfungsi untuk memantau dan mengendalikan lalu lintas data yang masuk maupun keluar dari suatu jaringan komputer berdasarkan aturan keamanan yang telah ditentukan.</p></div>
@@ -236,7 +236,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <figcaption>Gambar 5. Firewall berada di antara internet dan jaringan internal, lalu menyaring lalu lintas data.</figcaption>
   </figure>
 </section>
-
+ 
 <section class="topic" id="virus">
   <h2>F. Pengertian/Definisi Virus dalam Bidang TIK</h2>
   <div class="def"><p>Virus komputer adalah jenis program berbahaya (malware) yang dapat menyisipkan dirinya ke dalam file atau program lain dan berkembang biak ketika file atau program tersebut dijalankan.</p></div>
@@ -257,7 +257,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <figcaption>Gambar 6. Virus dapat menyebar lewat file terinfeksi, flashdisk, dan jaringan.</figcaption>
   </figure>
 </section>
-
+ 
 <section class="topic" id="extranet">
   <h2>G. Kelebihan dan Kerugian Extranet</h2>
   <div class="def"><p>Extranet merupakan jaringan yang memberikan akses terbatas kepada pihak luar tertentu untuk menggunakan informasi atau layanan yang dimiliki suatu organisasi.</p></div>
@@ -290,7 +290,7 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <li>Membutuhkan tenaga atau pengelola yang memahami teknologi jaringan dan keamanan informasi.</li>
   </ol>
 </section>
-
+ 
 <section class="topic" id="tabel">
   <h2>Tabel Pendukung Materi</h2>
   <h3 class="t">Tabel 1. Perbedaan Internet, Intranet, dan Extranet</h3>
@@ -316,21 +316,21 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <tr><td>Tujuan</td><td>Mencegah akses tidak sah</td><td>Melindungi dari program berbahaya</td></tr>
   </table></div>
 </section>
-
+ 
 <section class="topic" id="video">
   <h2>Video Pendukung</h2>
   <p>Video berikut menjelaskan perbedaan Wireless Access Point dan router Wi-Fi, dua perangkat yang berperan dalam menyediakan hotspot.</p>
   <div class="video"><iframe src="https://www.youtube.com/embed/Ppp88CWmI-I" title="Wireless Access Point VS Wifi Router" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
   <p class="cap">Sumber: Guru Digital, <i>Wireless Access Point VS Wifi Router. What’s the difference?</i> (YouTube).</p>
 </section>
-
+ 
 <section class="topic" id="kesimpulan">
   <h2>Kesimpulan</h2>
   <p>Teknologi informasi memiliki peran penting dalam mendukung berbagai kegiatan manusia, terutama dalam memperoleh, mengolah, menyimpan, dan menyampaikan informasi. Hotspot memudahkan pengguna mengakses internet, file digunakan untuk menyimpan data digital, sedangkan framework membantu proses pengembangan perangkat lunak agar lebih terstruktur dan efisien.</p>
   <p>Selain itu, keamanan jaringan melalui penggunaan firewall, perlindungan terhadap virus komputer, serta pengelolaan jaringan internet, intranet, dan extranet sangat diperlukan untuk menjaga keamanan informasi. Extranet juga memberikan kemudahan dalam kerja sama dengan pihak luar, meskipun tetap memiliki risiko yang perlu diperhatikan.</p>
   <p>Dengan memahami konsep-konsep tersebut, pengguna diharapkan dapat memanfaatkan teknologi informasi secara lebih baik, efektif, dan bertanggung jawab.</p>
 </section>
-
+ 
 <section class="topic refs" id="pustaka">
   <h2>Daftar Pustaka</h2>
   <h3>A. Buku</h3>
@@ -358,11 +358,11 @@ footer{padding-top:2rem;color:var(--muted);font-size:.9rem}
     <li>Gopinath, M., &amp; Sethuraman, S. C. (2023). A comprehensive survey on deep learning based malware detection techniques. <i>Computer Science Review, 47</i>, Article 100529. <a href="https://doi.org/10.1016/j.cosrev.2022.100529">https://doi.org/10.1016/j.cosrev.2022.100529</a></li>
   </ol>
 </section>
-
-<footer>Nur Dzakiyyah Simatupang, Sistem Informasi, UIN Sumatera Utara. Tugas Pengantar Teknologi Informasi.</footer>
+ 
+<footer>Nur Dzakiyyah Simatupang, Sistem Informasi, UIN Sumatera Utara. Tugas Pengantar Teknologi Informasi. Versi 3, diperbarui 22 Desember 2026.</footer>
 </main>
 </div>
-
+ 
 <script>
 // Tandai menu samping sesuai bagian yang sedang dibaca
 var links=[].slice.call(document.querySelectorAll("nav.side a"));
@@ -376,3 +376,5 @@ window.addEventListener("scroll",mark,{passive:true});mark();
 </script>
 </body>
 </html>
+ 
+Claude finished the response
